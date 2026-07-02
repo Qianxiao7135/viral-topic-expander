@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款选题扩展器"
+  short_description: "基于多种爆款元素，为行业账号生成可拍摄的短视频选题清单"
+  default_prompt: "Use $viral-topic-expander to expand short-video topics for an industry with multiple viral angles."
